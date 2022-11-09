@@ -33,11 +33,11 @@
     "typescript": "^4.6.3"
   },
   "scripts": {
-    "dev": "ts-node-dev src/server.ts",
+    "dev": "node init && ts-node-dev src/server.ts",
     "watch": "tsc -w",
     "devAuth": "ts-node-dev src/authServer.ts",
-    "build": "rm -rf dist/ && tsc",
-    "start": "node dist/server.js",
+    "build": "node init && rm -rf dist/ && tsc",
+    "start": "node init && node dist/server.js",
     "start2": "node dist/authServer.js"
   },
   "author": "",
