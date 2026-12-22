@@ -47,11 +47,11 @@
     "webpack": "^5.73.0"
   },
   "scripts": {
-    "dev": "node init && nodemon dev",
-    "build": "node init && craco build",
+    "dev": "nodemon dev",
+    "build": "craco build",
     "test": "craco test",
     "eject": "react-scripts eject",
-    "start": "node init && craco start"
+    "start": "craco start"
   },
   "eslintConfig": {
     "extends": [
